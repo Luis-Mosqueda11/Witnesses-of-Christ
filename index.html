@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prophets &amp; Apostles Study Guide | Independent Student Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Disclaimer Banner -->
+  <div class="disclaimer-bar" role="region" aria-label="Project disclaimer">
+    <div class="container">
+      <strong>Independent Student Project:</strong> Created for personal gospel study and front-end web development practice. Not an official website of The Church of Jesus Christ of Latter-day Saints.
+    </div>
+  </div>
+
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Prophets and Apostles Study Guide Home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <div>
+          <span class="brand-title">Witnesses of Christ</span>
+          <span class="brand-subtitle">Student Study Guide &amp; Talk Directory</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        ☰ Menu
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home" class="nav-link" data-nav="home">Home (All 15 Leaders)</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">About &amp; Study Goals</a></li>
+          <li>
+            <a
+              href="https://www.churchofjesuschrist.org/learn/prophet-and-apostles?lang=eng"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nav-external"
+            >
+              Official Church Directory ↗
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Content Area -->
+  <main id="main-content" tabindex="-1">
+    <!-- Content is rendered dynamically by script.js based on URL hash (#home, #leader/<id>, #about) -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">Witnesses of Christ — Student Project</h2>
+        <p class="footer-text">
+          An independent educational website designed to help students explore biographies, recommended General Conference &amp; devotional messages, and official links for the First Presidency and Quorum of the Twelve Apostles.
+        </p>
+        <p class="footer-disclaimer">
+          All official biographies, full talk texts, and institutional resources belong to Intellectual Reserve, Inc. and are linked directly on
+          <a href="https://www.churchofjesuschrist.org/?lang=eng" target="_blank" rel="noopener noreferrer">ChurchofJesusChrist.org</a>.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-subheading">Quick Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home">First Presidency &amp; Quorum of the Twelve</a></li>
+          <li><a href="#about">Project Purpose &amp; Study Reflection</a></li>
+          <li><a href="https://www.churchofjesuschrist.org/study/general-conference?lang=eng" target="_blank" rel="noopener noreferrer">General Conference Archive ↗</a></li>
+          <li><a href="https://speeches.byu.edu/" target="_blank" rel="noopener noreferrer">BYU Speeches Archive ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>Built with semantic HTML, responsive CSS, and vanilla JavaScript.</span>
+      <span id="footerYear"></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
